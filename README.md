@@ -6,6 +6,19 @@ Every day we write real code, hit real bugs, fix them, and push the full runnabl
 
 ---
 
+## 🚀 Quick Start — Run Day 02 Simulator
+
+```bash
+git clone https://github.com/mhaddaou/self-driving-car-30-days.git
+cd self-driving-car-30-days
+pip install -r requirements.txt
+python day02/day02_car.py
+```
+
+**Controls:** `WASD / Arrows` Drive · `B` Toggle Bug/Fix · `V` Toggle `cos/sin` Vectors · `R` Reset · `ESC` Quit
+
+---
+
 ## 🗺️ Start Here — Day 01
 - 👉 **[Read the Full 30-Day Roadmap (`ROADMAP_30_DAYS.md`)](ROADMAP_30_DAYS.md)**
 
@@ -13,8 +26,8 @@ Every day we write real code, hit real bugs, fix them, and push the full runnabl
 
 ### 🟢 Week 1 — 2D Simulator & Sensors
 - [x] **Day 01** — Challenge Kickoff & 4-Stage Architecture ([Full 30-Day Roadmap](ROADMAP_30_DAYS.md))
-- [ ] **Day 02** — First Road & Car in Python/Pygame + `cos`/`sin` Turning Fix *(Coming tomorrow!)*
-- [ ] **Day 03** — LiDAR Raycasting Lasers + Step & Binary Search Optimization
+- [x] **Day 02** — First Road & Car in Python/Pygame + `cos`/`sin` Turning Fix ([`day02/day02_car.py`](day02/day02_car.py))
+- [ ] **Day 03** — LiDAR Raycasting Lasers + Step & Binary Search Optimization *(Coming tomorrow!)*
 - [ ] **Day 04** — First Autonomous Drive (`if/else` Rules + Crash)
 - [ ] **Day 05** — Smooth Steering with PID Controller
 - [ ] **Day 06** — Hard Track & Dynamic Corner Speed
@@ -39,4 +52,4 @@ Every day we write real code, hit real bugs, fix them, and push the full runnabl
 
 ---
 
-⭐ **Star this repo** and follow **[@mhaddaou.ai](https://instagram.com/mhaddaou.ai)** so you don't miss Day 02 tomorrow!
+⭐ **Star this repo** and follow **[@mhaddaou.ai](https://instagram.com/mhaddaou.ai)** so you don't miss Day 03 tomorrow!
