@@ -6,16 +6,16 @@ Every day we write real code, hit real bugs, fix them, and push the full runnabl
 
 ---
 
-## 🚀 Quick Start — Run Day 02 Simulator
+## 🚀 Quick Start — Run Latest Simulator (Day 03 — LiDAR)
 
 ```bash
 git clone https://github.com/mhaddaou/self-driving-car-30-days.git
 cd self-driving-car-30-days
 pip install -r requirements.txt
-python day02/day02_car.py
+python day03/day03_lidar.py
 ```
 
-**Controls:** `WASD / Arrows` Drive · `B` Toggle Bug/Fix · `V` Toggle `cos/sin` Vectors · `R` Reset · `ESC` Quit
+**Controls:** `WASD / Arrows` Drive · `1 / 2 / 3` Switch LiDAR Modes (No-Wall Bug / 1px Slow / Step+Binary Fix) · `R` Reset · `ESC` Quit
 
 ---
 
@@ -27,8 +27,8 @@ python day02/day02_car.py
 ### 🟢 Week 1 — 2D Simulator & Sensors
 - [x] **Day 01** — Challenge Kickoff & 4-Stage Architecture ([Full 30-Day Roadmap](ROADMAP_30_DAYS.md))
 - [x] **Day 02** — First Road & Car in Python/Pygame + `cos`/`sin` Turning Fix ([`day02/day02_car.py`](day02/day02_car.py))
-- [ ] **Day 03** — LiDAR Raycasting Lasers + Step & Binary Search Optimization *(Coming tomorrow!)*
-- [ ] **Day 04** — First Autonomous Drive (`if/else` Rules + Crash)
+- [x] **Day 03** — LiDAR Raycasting Lasers + Step & Binary Search Optimization ([`day03/day03_lidar.py`](day03/day03_lidar.py))
+- [ ] **Day 04** — First Autonomous Drive (`if/else` Rules + Crash) *(Coming tomorrow!)*
 - [ ] **Day 05** — Smooth Steering with PID Controller
 - [ ] **Day 06** — Hard Track & Dynamic Corner Speed
 - [ ] **Day 07** — Week 1 Recap: Hardcoded Rules vs AI
@@ -52,4 +52,4 @@ python day02/day02_car.py
 
 ---
 
-⭐ **Star this repo** and follow **[@mhaddaou.ai](https://instagram.com/mhaddaou.ai)** so you don't miss Day 03 tomorrow!
+⭐ **Star this repo** and follow **[@mhaddaou.ai](https://instagram.com/mhaddaou.ai)** so you don't miss Day 04 tomorrow!
